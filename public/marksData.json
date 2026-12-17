@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "marks": {
+      "physics": 85,
+      "chemistry": 78,
+      "math": 92
+    }
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "marks": {
+      "physics": 72,
+      "chemistry": 68,
+      "math": 75
+    }
+  },
+  {
+    "id": 3,
+    "name": "Charlie Brown",
+    "marks": {
+      "physics": 90,
+      "chemistry": 88,
+      "math": 95
+    }
+  },
+  {
+    "id": 4,
+    "name": "Diana Prince",
+    "marks": {
+      "physics": 64,
+      "chemistry": 74,
+      "math": 70
+    }
+  },
+  {
+    "id": 5,
+    "name": "Ethan Hunt",
+    "marks": {
+      "physics": 78,
+      "chemistry": 82,
+      "math": 80
+    }
+  },
+  {
+    "id": 6,
+    "name": "Fiona Gallagher",
+    "marks": {
+      "physics": 95,
+      "chemistry": 91,
+      "math": 89
+    }
+  },
+  {
+    "id": 7,
+    "name": "George Martin",
+    "marks": {
+      "physics": 58,
+      "chemistry": 65,
+      "math": 62
+    }
+  },
+  {
+    "id": 8,
+    "name": "Hannah Abbott",
+    "marks": {
+      "physics": 83,
+      "chemistry": 79,
+      "math": 87
+    }
+  },
+  {
+    "id": 9,
+    "name": "Ian Malcolm",
+    "marks": {
+      "physics": 70,
+      "chemistry": 85,
+      "math": 76
+    }
+  },
+  {
+    "id": 10,
+    "name": "Julia Roberts",
+    "marks": {
+      "physics": 88,
+      "chemistry": 94,
+      "math": 91
+    }
+  }
+]
