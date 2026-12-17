@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Basic",
+    "price": 29.99,
+    "description": "Ideal for beginners looking for essential gym equipment and flexible workout hours.",
+    "features": [
+      "Access to cardio and weight training areas",
+      "Functional turf and stretching zone access",
+      "Locker room and shower facilities",
+      "Standard gym hours (6 AM - 10 PM)",
+      "Gym mobile app for workout tracking",
+      "1 Free initial fitness assessment"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard",
+    "price": 49.99,
+    "popular": true,
+    "description": "Perfect for regular gym-goers who want 24/7 access, pools, and energetic group classes.",
+    "features": [
+      "All Basic plan features included",
+      "24/7 Unlimited gym access",
+      "Access to all club locations",
+      "Unlimited group fitness classes (Yoga, HIIT, Spin, Zumba)",
+      "Access to indoor lap pool, sauna, and steam room",
+      "2 Free guest passes per month",
+      "Monthly 3D body composition scan"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium",
+    "price": 79.99,
+    "description": "The complete fitness package with personal coaching, nutrition, and full recovery amenities.",
+    "features": [
+      "All Standard plan features included",
+      "4 One-on-one personal training sessions per month",
+      "Customized nutrition and meal plan",
+      "Priority class booking (reserve up to 7 days early)",
+      "HydroMassage, cold plunge, and recovery lounge access",
+      "Unlimited guest passes",
+      "Private permanent locker with complimentary towel service",
+      "1 Free post-workout protein shake per visit",
+      "20% discount on supplements and gym apparel",
+      "Complimentary kids club & childcare (up to 2 hours daily)"
+    ]
+  }
+]
